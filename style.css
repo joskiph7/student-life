@@ -1,0 +1,205 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #e8eef4;
+    color: #263746;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+header {
+    background-color: #335d82;
+    color: white;
+    text-align: center;
+    padding: 25px 14px;
+}
+
+h1 {
+    font-size: 27px;
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0;
+}
+
+nav {
+    background-color: #d3e2ef;
+    text-align: center;
+    padding: 13px;
+}
+
+nav a {
+    margin: 0 8px;
+    font-weight: bold;
+}
+
+a {
+    color: #245b86;
+}
+
+nav .active {
+    color: #172e44;
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 18px;
+}
+
+.page-title {
+    text-align: center;
+    color: #335d82;
+}
+
+section {
+    background-color: #fafcfe;
+    border: 1px solid #bdcddd;
+    border-left: 4px solid #507ca1;
+    padding: 18px 22px;
+    margin: 16px 0;
+}
+
+h2 {
+    color: #335d82;
+    font-size: 20px;
+    margin-top: 0;
+}
+
+ul {
+    list-style-type: square;
+}
+
+ol {
+    list-style-type: upper-roman;
+}
+
+.columns {
+    column-width: 290px;
+    column-gap: 30px;
+    column-rule: 1px solid #d0dbe4;
+}
+
+.columns p {
+    margin-top: 0;
+}
+
+.gallery {
+    width: 100%;
+    max-width: 640px;
+    height: 340px;
+    position: relative;
+    margin: 0 auto;
+}
+
+.gallery img {
+    position: absolute;
+    width: 62%;
+    height: 74%;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 1px 3px 6px #8495a5;
+}
+
+.photo1 {
+    left: 0;
+    top: 0;
+    z-index: 1;
+}
+
+.photo2 {
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+}
+
+.small {
+    font-size: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+th, td {
+    border: 1px solid #9fb3c5;
+    padding: 9px;
+}
+
+th {
+    background-color: #d3e2ef;
+}
+
+label {
+    display: block;
+    margin: 10px 0 4px;
+}
+
+input, select, textarea {
+    width: 100%;
+    max-width: 550px;
+    display: block;
+    font: inherit;
+    padding: 8px;
+    border: 1px solid #9fb3c5;
+}
+
+button {
+    background: #335d82;
+    border: 0;
+    color: white;
+    padding: 8px 15px;
+    margin: 12px 5px 0 0;
+    font: inherit;
+    cursor: pointer;
+}
+
+.clock {
+    padding: 10px;
+    background-color: #d3e2ef;
+}
+
+footer {
+    text-align: center;
+    background-color: #335d82;
+    color: white;
+    padding: 12px;
+    font-size: 13px;
+}
+
+footer a {
+    color: white;
+}
+
+footer p {
+    margin: 4px;
+}
+
+
+@media (max-width: 600px) {
+    .gallery {
+        height: 225px;
+    }
+    nav a {
+        display: inline-block;
+    }
+    h1 {
+        font-size: 21px;
+    }
+}
+
+#reviews {
+    white-space: pre-line;
+}

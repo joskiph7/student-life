@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Відгуки — Студентське життя</title>
+        <link rel="stylesheet" href="style.css">
+        <style>
+            .page-links { text-align: center; margin: 18px 0; }
+        </style>
+        <script src="script.js" defer></script>
+    </head>
+    <body id="top">
+        <header>
+            <h1>Що мені сподобалося у студентському житті</h1>
+            <p>Марков Богдан, група ЕШ-11</p>
+        </header>
+        <nav><a href="index.html">Головна</a> | <a href="study.html">Навчання</a> | <a href="life.html">Студентське життя</a> | <a href="feedback.html" class="active" aria-current="page">Відгуки</a>
+        </nav>
+        <main>
+            <h2 class="page-title">Відгуки</h2>
+            <p class="page-links"><a href="#form">Форма відгуку</a> · <a href="#saved">Збережені відгуки</a></p>
+            <section id="form">
+                <h2>Залиште відгук про сайт</h2>
+                <form id="feedback">
+                    <label for="name">Ім’я</label>
+                    <input id="name" name="name" required>
+                    <label for="rating">Оцінка сайту</label>
+                    <select id="rating" name="rating" required>
+                        <option value="">Оберіть оцінку</option>
+                        <option>Відмінно</option>
+                        <option>Добре</option>
+                        <option>Задовільно</option>
+                    </select>
+                    <label for="message">Ваш відгук</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <button type="submit">Залишити відгук</button>
+                    <button type="reset">Очистити</button>
+                    <p id="result" role="status"></p>
+                </form>
+            </section>
+            <section id="saved">
+                <h2>Збережені відгуки</h2>
+                <div id="reviews">
+                    <p>Відгуків поки немає.</p>
+                </div>
+            </section>
+            <p><a href="#top">На початок сторінки &#8593;</a></p>
+        </main>
+        <footer>
+            <p>© Марков Богдан | Група ЕШ-11 | Варіант 11</p>
+            <p>Викладач: Олена Поморцева</p>
+            <p>Каразінський університет: <a href="tel:+380443345236">+38 (044) 334-52-36</a> · <a href="https://start.karazin.ua/page/contact/">Контакти</a> · <a href="https://www.facebook.com/KarazinUniversity">Facebook</a></p>
+        </footer>
+    </body>
+</html>
